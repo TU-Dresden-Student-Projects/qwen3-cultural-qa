@@ -1,0 +1,11 @@
+.DS_Store
+__pycache__/
+.ipynb_checkpoints/
+.venv/
+.env
+*.csv
+*.tsv
+*.zip
+/dev/
+/sample_submission/
+/Cultural_QA_project_brief.pdf
