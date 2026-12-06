@@ -1,6 +1,6 @@
 # Model training on ZIH
 
-For the verified CPU-only Cursor connection, see the [Visualization setup](zih-visualization-cursor.md). Use Barnard for CPU preparation when available, and Capella or Alpha with a full GPU for the CUDA baseline and fine-tuning. These cluster workflows have yet to be verified end to end.
+For the verified CPU-only Cursor connection, see the [Visualization setup](zih-visualization-cursor.md). Use Barnard for CPU preparation when available, and Capella or Alpha with a full GPU for the CUDA baseline and fine-tuning. See the separate [GPU connection guide](zih-gpu-cursor.md) for Cursor setup on Capella or Alpha. That connection still needs an end-to-end test.
 
 Fine-tune [Qwen3-8B-Base](https://huggingface.co/Qwen/Qwen3-8B-Base) on TU Dresden ZIH for multiple-choice and short-answer Cultural QA. The training method and final GPU requirements are open.
 
